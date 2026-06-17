@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+     font-family: "Inter", sans-serif;
+}
+
+.far{
+    background-color: #282829;
+    padding: 10px 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.zenn{
+    display: flex;
+    gap: 15px;
+    padding-top: 15px;
+}
+
+h1{
+    text-align: center;
+    font-size: 50px;
+    margin-top: 40px;
+}
+
+.gh{
+    display: flex;
+    padding: 10px 50px;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
